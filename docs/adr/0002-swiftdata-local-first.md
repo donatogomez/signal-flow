@@ -30,8 +30,9 @@ User-authored changes are optimistic and durable via an **outbox**; telemetry is
 sequence-based ordering/dedup (see [Data Layer](../06-data-layer.md)).
 
 > **Implementation note.** The outbox and sequence-based dedup were not built: there is no backend
-> to reconcile with, readings are deduplicated by id, and acknowledgement is local only. The rest of
-> the decision stands as written. See [SwiftData Persistence](../21-swiftdata-persistence.md).
+> to reconcile with, readings are deduplicated by id, and acknowledgement is local only. The
+> `VersionedSchema`/`SchemaMigrationPlan` was not adopted either: there is a single, unversioned schema
+> so far. The rest of the decision stands as written. See [SwiftData Persistence](../21-swiftdata-persistence.md).
 
 ## Consequences
 
